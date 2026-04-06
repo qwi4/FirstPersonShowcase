@@ -1,0 +1,31 @@
+{
+    "name": "Application",
+    "rootNamespace": "",
+    "references": [
+        "Unity.Addressables",
+        "Unity.Addressables.Editor",
+        "Unity.InputSystem",
+        "Unity.ResourceManager",
+        "Unity.TextMeshPro",
+        "Unity.Cinemachine",
+        "Unity.Timeline",
+        "Unity.Timeline.Editor",
+        "Zenject",
+        "Zenject-Editor",
+        "Data",
+        "Infrastructure",
+        "Domain",
+        "UniTask",
+        "DOTween.Modules",
+        "DialogueSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

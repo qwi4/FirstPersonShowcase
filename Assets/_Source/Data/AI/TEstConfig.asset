@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2f926694eca4777b3381b948276a329, type: 3}
+  m_Name: TEstConfig
+  m_EditorClassIdentifier: Infrastructure::SingleHistory.Infrastructure.AI.Config.AiAgentConfig
+  _faction: 1
+  _friendlyReaction: 0
+  _postDialogueBehavior: 1
+  _patrolSpeed: 2
+  _suspicionSpeed: 1
+  _searchSpeed: 3
+  _chaseSpeed: 5
+  _fleeSpeed: 5
+  _approachSpeed: 5
+  _suspicionTurnSpeed: 3
+  _fleeDistance: 15
+  _dialogueTriggerDistance: 4
+  _approachRepathThreshold: 0.5
+  _viewDistance: 15
+  _viewAngle: 90
+  _visionGainRate: 0.5
+  _obstacleMask:
+    serializedVersion: 2
+    m_Bits: 64
+  _hearingMultiplier: 1
+  _flashlightDetectionRange: 20
+  _flashlightGainRate: 0.3
+  _awarenessDecayRate: 0.2
+  _suspicionThreshold: 0.2
+  _searchThreshold: 0.5
+  _chaseThreshold: 0.8
+  _suspicionDuration: 3
+  _searchDuration: 8
+  _lostTargetDuration: 5

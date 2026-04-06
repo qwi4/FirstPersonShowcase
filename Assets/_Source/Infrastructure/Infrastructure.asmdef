@@ -1,0 +1,32 @@
+{
+    "name": "Infrastructure",
+    "rootNamespace": "",
+    "references": [
+        "PixelCrushers",
+        "Unity.Addressables",
+        "Unity.Addressables.Editor",
+        "Unity.InputSystem",
+        "Unity.ResourceManager",
+        "Unity.TextMeshPro",
+        "Unity.Cinemachine",
+        "Unity.Timeline",
+        "Unity.Timeline.Editor",
+        "Zenject",
+        "Zenject-Editor",
+        "Domain",
+        "Data",
+        "TriInspector",
+        "UniTask",
+        "UniTask.Addressables",
+        "DialogueSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
